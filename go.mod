@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/cli/go-gh/v2 v2.12.2
 	github.com/pelletier/go-toml/v2 v2.3.1
-	golang.org/x/mod v0.29.0
+	golang.org/x/mod v0.37.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -22,5 +22,5 @@ require (
 	github.com/thlib/go-timezone-local v0.0.0-20210907160436-ef149e42d28e // indirect
 	golang.org/x/sys v0.31.0 // indirect
 	golang.org/x/term v0.30.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
